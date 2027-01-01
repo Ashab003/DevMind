@@ -9,3 +9,4 @@ _Diagram coming soon._
 
 ## Tech stack
 Spring Boot, FastAPI, LangChain, LangGraph, Qdrant, Neo4j, PostgreSQL, Redis, React, Tree-sitter, Docker
+Project tracking: Linear
